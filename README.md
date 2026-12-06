@@ -11,7 +11,7 @@ All the code from *Automata Theory and Formal Languages* by Cole Ducade (Time & 
 
 ## Run it
 
-Requirements: Python 3.9 or later (standard library only; tested with 3.9 and 3.12)
+Requirements: Python 3.10 or later (standard library only; tested with Python 3.12)
 
 Example:
 
